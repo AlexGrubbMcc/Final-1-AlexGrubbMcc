@@ -149,3 +149,79 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     font-weight: bold;
     text-underline-offset: 4px;
 }
+
+/* Home page */
+.hero-photo {
+    display: none;
+    width: 100%;
+    aspect-ratio: 1.9;
+    object-fit: cover;
+    object-position: center 22%;
+}
+
+.hero-photo-mobile {
+    width: 90%;
+    margin: 16px auto 0;
+}
+
+.hero-caption {
+    padding: 24px 0;
+    border-bottom: 2px solid var(--dark);
+}
+
+.hero-caption .text-link {
+    display: inline-block;
+    margin-top: 12px;
+}
+
+.menu-section {
+    padding: 24px 0 36px;
+}
+
+.menu-section h2 {
+    font-size: 22px;
+}
+
+.menu-icons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 16px;
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+    font: bold 15px Arial, sans-serif;
+    text-align: center;
+}
+
+.menu-icons li {
+    min-width: 80px;
+}
+
+.menu-icons img {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 8px;
+    object-fit: contain;
+}
+
+.feature {
+    background: var(--yellow);
+}
+
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 28px 0 32px;
+}
+
+.framed-photo {
+    width: 100%;
+    border: 3px solid var(--dark);
+}
+
+.feature-intro {
+    margin: 0 0 8px;
+    font-style: italic;
+}
