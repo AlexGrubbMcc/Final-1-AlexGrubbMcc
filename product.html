@@ -25,8 +25,73 @@
         </div>
     </header>
 
-    <main class="page-width" id="main">
-        <h1>The Classic Blaze Burger</h1>
+    <main class="page-width product-page" id="main">
+        <div class="product-heading">
+            <h1>The Classic Blaze Burger</h1>
+            <p>Charred on the grill, stacked with cheddar, and finished with smoky pepper sauce.</p>
+        </div>
+
+        <div class="two-columns product-grid">
+            <div class="product-photos">
+                <img class="framed-photo" src="images/classic-blaze.webp" alt="Classic Blaze Burger and fries on a wooden board" width="1000" height="667">
+                <figure>
+                    <img src="images/classic-blaze-detail.webp" alt="Close-up of the sesame bun, grilled patty, cheddar, and toppings" width="556" height="494">
+                    <figcaption>A closer look at the Classic Blaze</figcaption>
+                </figure>
+            </div>
+
+            <div class="product-info">
+                <p class="price">$9.50</p>
+                <form id="cart-form">
+                    <label for="quantity">Quantity</label>
+                    <div class="cart-actions">
+                        <input type="number" id="quantity" value="1" min="1" max="4" required>
+                        <button class="button" type="submit">Add to cart</button>
+                    </div>
+                    <p class="status" id="cart-status" role="status">Demo cart: 0 burgers</p>
+                </form>
+
+                <section class="tabs" aria-labelledby="details-heading">
+                    <h2 id="details-heading">Burger details</h2>
+                    <div class="tab-buttons">
+                        <button type="button" class="tab-button tab-active" data-tab="flavor" aria-controls="flavor" aria-pressed="true">Flavor</button>
+                        <button type="button" class="tab-button" data-tab="ingredients" aria-controls="ingredients" aria-pressed="false">Ingredients</button>
+                        <button type="button" class="tab-button" data-tab="sides" aria-controls="sides" aria-pressed="false">Sides</button>
+                    </div>
+                    <div class="tab-panel" id="flavor">
+                        <p>A smoky first bite with a little heat at the end. Fresh lettuce and tomato balance the grilled beef and cheddar.</p>
+                    </div>
+                    <div class="tab-panel" id="ingredients">
+                        <p>Grilled beef, cheddar, lettuce, tomato, red onion, pickles, and smoky pepper sauce on a toasted sesame bun.</p>
+                    </div>
+                    <div class="tab-panel" id="sides">
+                        <p>Try it with crispy fries. The photo shows a serving suggestion. The listed price is for the burger.</p>
+                    </div>
+                </section>
+
+                <section class="burger-questions" aria-labelledby="questions-heading">
+                    <h2 id="questions-heading">Good to know</h2>
+                    <div class="faq">
+                        <button type="button" class="faq-question" aria-controls="spice-answer" aria-expanded="false">How spicy is it?</button>
+                        <div class="faq-answer" id="spice-answer">
+                            <p>The pepper sauce gives it a medium kick.</p>
+                        </div>
+                    </div>
+                    <div class="faq">
+                        <button type="button" class="faq-question" aria-controls="bun-answer" aria-expanded="false">What kind of bun comes with it?</button>
+                        <div class="faq-answer" id="bun-answer">
+                            <p>It comes on a toasted sesame seed bun.</p>
+                        </div>
+                    </div>
+                    <div class="faq">
+                        <button type="button" class="faq-question" aria-controls="cart-answer" aria-expanded="false">What happens when I add one?</button>
+                        <div class="faq-answer" id="cart-answer">
+                            <p>The demo cart counts the burgers you add while you’re on this page.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
     </main>
 
     <footer class="site-footer">
@@ -48,5 +113,7 @@
             </div>
         </div>
     </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
