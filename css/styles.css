@@ -1,0 +1,151 @@
+
+:root {
+    --orange: #f69a48;
+    --yellow: #fff4a5;
+    --green: #7af27a;
+    --dark: #15100d;
+    --paper: #fffaf0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--orange);
+    color: var(--dark);
+    font: 18px/1.5 Georgia, serif;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+h1, h2 {
+    margin: 0;
+    font-family: "Arial Black", Arial, sans-serif;
+    font-weight: 900;
+    letter-spacing: -1px;
+    line-height: 1.1;
+}
+
+h1 {
+    font-size: 38px;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+p {
+    margin: 12px 0 0;
+}
+
+a {
+    color: inherit;
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -80px;
+    left: 16px;
+    z-index: 1;
+    padding: 8px 16px;
+    background: var(--paper);
+}
+
+.skip-link:focus {
+    top: 8px;
+}
+
+.page-width {
+    width: 90%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.site-header, .site-footer {
+    background: var(--dark);
+    color: var(--paper);
+}
+
+.header-inner, .footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 76px;
+    padding: 10px 0;
+}
+
+.footer-inner {
+    flex-wrap: wrap;
+}
+
+.brand {
+    flex: 0 0 auto;
+}
+
+.nav-links, .social-logos {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+}
+
+.nav-links {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-links a {
+    font: bold 14px Arial, sans-serif;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.nav-links a:hover, .nav-links a[aria-current="page"] {
+    color: var(--orange);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.social-logos img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 10px 18px;
+    border: 2px solid var(--dark);
+    border-radius: 32px;
+    background: var(--green);
+    color: var(--dark);
+    font: bold 16px/1.4 Arial, sans-serif;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: var(--dark);
+    color: var(--paper);
+}
+
+.text-link {
+    font-weight: bold;
+    text-underline-offset: 4px;
+}
